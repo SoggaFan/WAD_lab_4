@@ -1,0 +1,82 @@
+/* style.css — простой чистый стиль для ЛР А-4 */
+:root{
+  --bg: #f6f8fb;
+  --card: #fff;
+  --accent: #2b6cb0;
+  --muted: #666;
+  --warn: #b06b00;
+  --err: #b00020;
+}
+
+* { box-sizing: border-box; font-family: Arial, "Helvetica Neue", Helvetica, sans-serif; }
+body {
+  margin: 0;
+  padding: 18px;
+  background: var(--bg);
+  color: #111;
+}
+
+header {
+  background: var(--accent);
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 8px;
+  margin-bottom: 14px;
+}
+header h1 { margin: 0 0 6px 0; font-size: 1.1rem; }
+header p { margin: 0; font-size: 0.95rem; color: rgba(255,255,255,0.95); }
+
+main { max-width: 980px; margin: 0 auto; }
+
+.summary {
+  padding: 10px;
+  background: var(--card);
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+  margin-bottom: 12px;
+}
+
+.tables { margin-bottom: 18px; }
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0 20px 0;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+.data-table thead th {
+  background: #eef6ff;
+  padding: 8px 10px;
+  border: 1px solid #d6e6ff;
+  text-align: left;
+  font-weight: 700;
+}
+.data-table td {
+  padding: 8px 10px;
+  border: 1px solid #e6eef9;
+  background: #fff;
+  vertical-align: top;
+}
+.data-table tbody tr:nth-child(odd) td { background: #fbfdff; }
+
+.warning {
+  background: #fff7e6;
+  border-left: 4px solid var(--warn);
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  font-weight: 600;
+  color: #663a00;
+}
+
+.error {
+  background: #ffe2e6;
+  border-left: 4px solid var(--err);
+  padding: 12px;
+  margin: 20px;
+  border-radius: 6px;
+  font-weight: 700;
+  color: var(--err);
+}
+
+footer { margin-top: 22px; text-align: center; color: var(--muted); font-size: 0.95rem; }
